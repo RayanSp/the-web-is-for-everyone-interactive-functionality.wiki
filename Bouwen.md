@@ -1,1 +1,6 @@
-#
+## Moeizaam begin 
+
+Ik liep al gelijk tegen een obstakel aan bij het installeren van alle folders die nodig waren. 
+
+(npm start werkte niet)
+(handmatig dingen aanpassen in package.json) 
