@@ -10,5 +10,10 @@ Ik liep al gelijk tegen een obstakel aan bij het installeren van alle folders di
 ## nodemon 
 https://www.npmjs.com/package/nodemon
 
-
 ## Posten 
+
+## Formulier 
+ - Autocomplete
+ - required 
+ - :focus
+ - :after
