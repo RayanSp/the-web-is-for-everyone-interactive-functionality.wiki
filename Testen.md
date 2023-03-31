@@ -6,9 +6,9 @@ Tijdens de code en design review hebben wij onze website getest op verschillende
 
 Ik heb mijn website getest op een erg oude Nokia en op een iPad 1. 
 
-![Foto 31-03-2023 10 23 16](https://user-images.githubusercontent.com/112861069/229082660-134c55a8-ceb6-42ec-97df-2df20c41da65.jpeg)
+<img width="700" alt="Schermafbeelding 2023-03-16 om 11 46 28" src="https://user-images.githubusercontent.com/112861069/229082660-134c55a8-ceb6-42ec-97df-2df20c41da65.jpeg">
 
-![Foto 31-03-2023 10 15 29](https://user-images.githubusercontent.com/112861069/229082693-cff0aa00-73cf-4238-b8da-f7e9cb70d5ec.jpeg)
+<img width="700" alt="Schermafbeelding 2023-03-16 om 11 46 28" src="https://user-images.githubusercontent.com/112861069/229082693-cff0aa00-73cf-4238-b8da-f7e9cb70d5ec.jpeg">
 
 
  **- Op welke browser heb je getest?**
